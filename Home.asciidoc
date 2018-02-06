@@ -15,6 +15,7 @@ Block-chain?
 - Trusted advanced computing.
 
 
+
 +'s::
 - Accountability, Robustness, Durability.
 - No more missed transactions, machine or human errors.
@@ -25,6 +26,7 @@ Block-chain?
 - Network reconciles every transaction that happens in ten minute intervals. Each group of this transaction referred as 
   BLOCK.
 - Bitcoin is managed by its network, and not any one central authority. Decentralization means the network operates on a user-to-user (or peer-to-peer) basis. The forms of mass collaboration this makes possible are just beginning to be investigated. 
+
 
 
 -'s::
@@ -42,6 +44,8 @@ NODE: Computer connected to the block-chain network using a client that performs
 
 
 I have created another page where we discuss about the use-cases of the block-chain. Please jump in there to see if you can add your valuable suggestions or help in improving this wiki. 
+
+DISCLAIMER: If you find any information as inappropriate, not correct, copied then please reach out to the wiki owner for correction. 
 
  Sources:
  Ian Khan, TEDx Speaker
