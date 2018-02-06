@@ -1,0 +1,11 @@
+
+Fintech/Finance industry is strongly using block-chain for following:
+
+ - International remittances - cut the middle-man for these types of transactions.
+ - Wallets ( the most common GUI devised for the block-chain).
+ 
+
+
+
+Source:
+William Mougayer, author The Business Block-chain: Promise, Practice, and the Application of the Next Internet Technology(2016)
