@@ -3,8 +3,18 @@ Fintech/Finance industry is strongly using block-chain for following:
 
  - International remittances - cut the middle-man for these types of transactions.
  - Wallets ( the most common GUI devised for the block-chain).
- 
 
+(more details soon..) 
+
+I'm going to break down different sectors here and will update as soon as we accumulate more knowledge in block-chain. 
+
+Banking Sector::
+Insurance Sector::
+Payment Companies::
+Gift Cards and Loyalty programs::
+Human Resources Departments::
+Healthcare Institutions::
+Voting::
 
 
 Source:
