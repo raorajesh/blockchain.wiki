@@ -16,6 +16,10 @@ Human Resources Departments::
 Healthcare Institutions::
 Voting::
 
+Additional Notes::
+
+ECDSA(Elliptical Curve Digital Signature Algorithm) - logins dont require email, yet allow software to be built that can guarantee an owner of a private jey signed a hashed message.
+ECDSA+MetaMask+Web3+EthJS to create identity for an app w/o storing personal info. 
 
 Source:
 William Mougayer, author The Business Block-chain: Promise, Practice, and the Application of the Next Internet Technology(2016)
