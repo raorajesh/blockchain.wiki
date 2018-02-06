@@ -4,11 +4,16 @@ I would like to be precise with what I'm writing here and not the long lines:
 
 Block-chain?
 
-- by design, the block-chain is decentralized technology.
+- By design, the block-chain is decentralized technology.
 - Incorruptible digital ledger of transactions.
 - No single point of failure.
 - cannot be controlled by single entity.
 - Network of Computing Nodes makes up block chain.
+- Decentralized databases applications consensus.
+- Smart Contracts.
+- Proof of work/stake.
+- Trusted advanced computing.
+
 
 +'s::
 - Accountability, Robustness, Durability.
