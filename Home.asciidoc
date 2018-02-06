@@ -10,7 +10,7 @@ Block-chain?
 - cannot be controlled by single entity.
 - Network of Computing Nodes makes up block chain.
 
-+'s
++'s::
 - Accountability, Robustness, Durability.
 - No more missed transactions, machine or human errors.
 - No exchanges without consent of parties involved.
@@ -22,7 +22,7 @@ Block-chain?
 - Bitcoin is managed by its network, and not any one central authority. Decentralization means the network operates on a user-to-user (or peer-to-peer) basis. The forms of mass collaboration this makes possible are just beginning to be investigated. 
 
 
--'s
+-'s::
 There is a possibility to alter the unit of data or information on the block-chain by using large amount of computing power to override the entire network but which is highly unlikely to happen. 
 
 
