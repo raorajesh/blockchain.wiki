@@ -1,0 +1,43 @@
+Welcome to the block-chain wiki!
+
+I would like to be precise with what I'm writing here and not the long lines:
+
+What is block-chain?
+
+- Incorruptible digital ledger of transactions.
+- No single point of failure.
+- cannot be controlled by single entity.
+- Network of Computing Nodes makes up block chain.
+
++'s:
+- Accountability, Robustness, Durability.
+- No more missed transactions, machine or human errors.
+- No exchanges without consent of parties involved.
+- Records the validity of the transaction not only on one centralized location but on the distributed ones.
+- Transparent, Incorruptible.  
+- Network lives in state of consensus, and self auditing ecosystem of digital value.
+- Network reconciles every transaction that happens in ten minute intervals. Each group of this transaction referred as 
+  BLOCK.
+ 
+
+-'s:
+There is a possibility to alter the unit of data or information on the block-chain by using large amount of computing power to override the entire network but which is highly unlikely to happen. 
+
+
+Some of the Block Chain E.g.., Documents of any type cannot be edited by multi-users, but google docs made it simple by making the distributed data to be editable by multiple users at once. This is so called Distributed databases. 
+
+
+Network of Nodes:: 
+
+
+
+
+
+
+
+ Sources:
+ Ian Khan, TEDx Speaker
+ Vitalik Buterin, Ethereum Founder/Inventor
+
+
+ 
